@@ -1,0 +1,10 @@
+/mnt/data1/time-2026/03-march/30/spinoffs/zos-plugin-iroh-gossip/target/debug/deps/serde_bencode-815e7777b515642e.d: /home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_bencode-0.2.4/src/lib.rs /home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_bencode-0.2.4/src/de.rs /home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_bencode-0.2.4/src/error.rs /home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_bencode-0.2.4/src/ser.rs /home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_bencode-0.2.4/src/ser/string.rs /home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_bencode-0.2.4/src/value.rs
+
+/mnt/data1/time-2026/03-march/30/spinoffs/zos-plugin-iroh-gossip/target/debug/deps/libserde_bencode-815e7777b515642e.rmeta: /home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_bencode-0.2.4/src/lib.rs /home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_bencode-0.2.4/src/de.rs /home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_bencode-0.2.4/src/error.rs /home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_bencode-0.2.4/src/ser.rs /home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_bencode-0.2.4/src/ser/string.rs /home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_bencode-0.2.4/src/value.rs
+
+/home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_bencode-0.2.4/src/lib.rs:
+/home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_bencode-0.2.4/src/de.rs:
+/home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_bencode-0.2.4/src/error.rs:
+/home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_bencode-0.2.4/src/ser.rs:
+/home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_bencode-0.2.4/src/ser/string.rs:
+/home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_bencode-0.2.4/src/value.rs:

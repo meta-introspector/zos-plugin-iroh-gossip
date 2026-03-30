@@ -1,0 +1,10 @@
+/mnt/data1/time-2026/03-march/30/spinoffs/zos-plugin-iroh-gossip/target/debug/deps/iroh_metrics-648c5c4e4e55fb40.d: /home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iroh-metrics-0.38.3/src/lib.rs /home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iroh-metrics-0.38.3/src/base.rs /home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iroh-metrics-0.38.3/src/encoding.rs /home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iroh-metrics-0.38.3/src/iterable.rs /home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iroh-metrics-0.38.3/src/metrics.rs /home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iroh-metrics-0.38.3/src/registry.rs
+
+/mnt/data1/time-2026/03-march/30/spinoffs/zos-plugin-iroh-gossip/target/debug/deps/libiroh_metrics-648c5c4e4e55fb40.rmeta: /home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iroh-metrics-0.38.3/src/lib.rs /home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iroh-metrics-0.38.3/src/base.rs /home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iroh-metrics-0.38.3/src/encoding.rs /home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iroh-metrics-0.38.3/src/iterable.rs /home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iroh-metrics-0.38.3/src/metrics.rs /home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iroh-metrics-0.38.3/src/registry.rs
+
+/home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iroh-metrics-0.38.3/src/lib.rs:
+/home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iroh-metrics-0.38.3/src/base.rs:
+/home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iroh-metrics-0.38.3/src/encoding.rs:
+/home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iroh-metrics-0.38.3/src/iterable.rs:
+/home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iroh-metrics-0.38.3/src/metrics.rs:
+/home/mdupont/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iroh-metrics-0.38.3/src/registry.rs:

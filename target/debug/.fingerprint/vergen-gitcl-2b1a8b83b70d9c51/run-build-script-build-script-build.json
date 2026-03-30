@@ -1,0 +1,1 @@
+{"rustc":6141084141458198165,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[6899836460530010361,"build_script_build",false,15379925054480647611]],"local":[{"RerunIfChanged":{"output":"debug/build/vergen-gitcl-2b1a8b83b70d9c51/output","paths":["build.rs"]}}],"rustflags":[],"config":0,"compile_kind":0}
